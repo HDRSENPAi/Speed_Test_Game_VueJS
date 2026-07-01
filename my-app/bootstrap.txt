@@ -1,0 +1,154 @@
+/* 1. Layout & Display */
+  d-none d-inline d-inline-block d-block d-flex d-inline-flex d-grid d-inline-grid
+  visible invisible
+  overflow-auto overflow-hidden overflow-scroll overflow-visible
+
+/* Float */
+  float-start float-end float-none
+
+/* Position */
+  position-static position-relative position-absolute position-fixed position-sticky
+  top-0 top-50 top-100
+  start-0 start-50 start-100
+  end-0 end-50 end-100
+  bottom-0 bottom-50 bottom-100
+
+/* 2. Spacing (Margin & Padding) */
+  /* m = margin, p = padding, t = top, b = bottom, s = start (left), e = end (right), x = left+right, y = top+bottom */
+  m-0 m-1 m-2 m-3 m-4 m-5 m-auto
+  mt-0 mt-1 mt-2 mt-3 mt-4 mt-5
+  mb-0 mb-1 mb-2 mb-3 mb-4 mb-5
+  ms-0 ms-1 ms-2 ms-3 ms-4 ms-5
+  me-0 me-1 me-2 me-3 me-4 me-5
+  mx-0 mx-1 mx-2 mx-3 mx-4 mx-5 mx-auto
+  my-0 my-1 my-2 my-3 my-4 my-5 my-auto
+
+  p-0 p-1 p-2 p-3 p-4 p-5
+  pt-0 pt-1 pt-2 pt-3 pt-4 pt-5
+  pb-0 pb-1 pb-2 pb-3 pb-4 pb-5
+  ps-0 ps-1 ps-2 ps-3 ps-4 ps-5
+  pe-0 pe-1 pe-2 pe-3 pe-4 pe-5
+  px-0 px-1 px-2 px-3 px-4 px-5
+  py-0 py-1 py-2 py-3 py-4 py-5
+
+/***** Spacing with breakpoints *****/
+  m-sm-3 m-md-4 m-lg-5
+  p-sm-3 p-md-4 p-lg-5
+
+/* 3. Colors */
+/* Text colors */
+  text-primary text-secondary text-success text-danger text-warning text-info text-light text-dark text-body text-muted text-white text-black-50 text-white-50
+
+/* Background colors */
+  bg-primary bg-secondary bg-success bg-danger bg-warning bg-info bg-light bg-dark bg-white bg-transparent
+
+/* Borders colors */
+  border border-primary border-secondary border-success border-danger border-warning border-info border-light border-dark border-white
+
+/* 4. Typography */
+  fw-light fw-normal fw-bold fw-bolder fst-italic fst-normal fs-1 fs-2 fs-3 fs-4 fs-5 fs-6
+
+/* Text transformations */
+  text-lowercase text-uppercase text-capitalize
+
+/* Text alignment */
+  text-start text-center text-end
+
+/* Text wrapping */
+  text-wrap text-nowrap text-break
+
+/* Text decoration */
+  text-decoration-none text-decoration-underline text-decoration-line-through
+
+/* Line height */
+  lh-1 lh-sm lh-base lh-lg lh-xl
+
+/* 5. Borders & Radius */
+  border border-0 border-top border-bottom border-start border-end
+  rounded rounded-0 rounded-circle rounded-pill rounded-top rounded-bottom rounded-start rounded-end
+
+/* 6. Sizing */
+  w-25 w-50 w-75 w-100 w-auto
+  mw-100 mw-auto
+  h-25 h-50 h-75 h-100 h-auto
+  min-vw-100 min-vh-100
+  vw-100 vh-100
+
+/* 7. Flexbox Utilities */
+  d-flex d-inline-flex
+  flex-row flex-row-reverse flex-column flex-column-reverse
+  flex-grow-0 flex-grow-1
+  flex-shrink-0 flex-shrink-1
+  flex-wrap flex-nowrap flex-wrap-reverse
+  justify-content-start justify-content-end justify-content-center justify-content-between justify-content-around justify-content-evenly
+  align-items-start align-items-end align-items-center align-items-baseline align-items-stretch
+  align-self-auto align-self-start align-self-end align-self-center align-self-baseline align-self-stretch
+  order-0 order-1 order-2 order-3 order-4 order-5 order-first order-last
+  gap-0 gap-1 gap-2 gap-3 gap-4 gap-5
+
+/* 8. Grid System */
+  container container-fluid container-sm container-md container-lg container-xl container-xxl
+  row g-0 g-1 g-2 g-3 g-4 g-5 gx-0 gx-1 gx-2 gx-3 gx-4 gx-5 gy-0 gy-1 gy-2 gy-3 gy-4 gy-5
+
+  col col-auto
+  col-1 col-2 col-3 col-4 col-5 col-6 col-7 col-8 col-9 col-10 col-11 col-12
+  col-sm col-sm-auto col-sm-1 col-sm-2 col-sm-3 col-sm-4 col-sm-5 col-sm-6 col-sm-7 col-sm-8 col-sm-9 col-sm-10 col-sm-11 col-sm-12
+  col-md col-md-auto col-md-1 col-md-2 col-md-3 col-md-4 col-md-5 col-md-6 col-md-7 col-md-8 col-md-9 col-md-10 col-md-11 col-md-12
+  col-lg col-lg-auto col-lg-1 col-lg-2 col-lg-3 col-lg-4 col-lg-5 col-lg-6 col-lg-7 col-lg-8 col-lg-9 col-lg-10 col-lg-11 col-lg-12
+  col-xl col-xl-auto col-xl-1 col-xl-2 col-xl-3 col-xl-4 col-xl-5 col-xl-6 col-xl-7 col-xl-8 col-xl-9 col-xl-10 col-xl-11 col-xl-12
+  col-xxl col-xxl-auto col-xxl-1 col-xxl-2 col-xxl-3 col-xxl-4 col-xxl-5 col-xxl-6 col-xxl-7 col-xxl-8 col-xxl-9 col-xxl-10 col-xxl-11 col-xxl-12
+
+/* 9. Buttons */
+  btn btn-primary btn-secondary btn-success btn-danger btn-warning btn-info btn-light btn-dark
+  btn-outline-primary btn-outline-secondary btn-outline-success btn-outline-danger btn-outline-warning btn-outline-info btn-outline-light btn-outline-dark
+  btn-lg btn-sm btn-block rounded-pill rounded
+
+/* 10. Forms */
+  form-control form-select form-check form-check-input form-check-label form-floating form-range form-switch form-text
+
+/* 11. Tables */
+  table table-striped table-bordered table-hover table-sm table-responsive
+
+/* 12. Utilities for Responsive */
+  d-none d-inline d-inline-block d-block d-flex d-inline-flex d-grid d-inline-grid
+  d-sm-none d-md-none d-lg-none d-xl-none d-xxl-none
+  d-sm-inline d-md-inline d-lg-inline d-xl-inline d-xxl-inline
+  d-sm-block d-md-block d-lg-block d-xl-block d-xxl-block
+  d-sm-flex d-md-flex d-lg-flex d-xl-flex d-xxl-flex
+  d-sm-grid d-md-grid d-lg-grid d-xl-grid d-xxl-grid
+
+  float-sm-start float-md-start float-lg-start float-xl-start float-xxl-start
+  float-sm-end float-md-end float-lg-end float-xl-end float-xxl-end
+  float-sm-none float-md-none float-lg-none float-xl-none float-xxl-none
+
+  text-sm-start text-md-start text-lg-start text-xl-start text-xxl-start
+  text-sm-center text-md-center text-lg-center text-xl-center text-xxl-center
+  text-sm-end text-md-end text-lg-end text-xl-end text-xxl-end
+
+  m-sm-0 m-md-0 m-lg-0 m-xl-0 m-xxl-0
+  p-sm-0 p-md-0 p-lg-0 p-xl-0 p-xxl-0
+
+/* Shadows */
+  shadow shadow-sm shadow-lg shadow-none
+
+/* Opacity */
+  opacity-0 opacity-25 opacity-50 opacity-75 opacity-100
+
+/* Cursor */
+  cursor-auto cursor-default cursor-pointer cursor-not-allowed
+
+/* Text decoration */
+  text-decoration-none text-decoration-underline text-decoration-line-through text-decoration-reset
+
+/* User select */
+  user-select-auto user-select-none user-select-text
+
+/* Vertical align */
+  align-baseline align-top align-middle align-bottom align-text-top align-text-bottom
+
+/* Visually hidden */
+  visually-hidden visually-hidden-focusable
+
+/* Stretched link */
+  stretched-link
+
